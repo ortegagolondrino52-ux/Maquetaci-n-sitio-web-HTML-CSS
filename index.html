@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio de Diseñador Gráfico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>Portfolio de Diseñador Gráfico</h1>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#estudios">Estudios</a></li>
+                <li><a href="#experiencia">Experiencia Laboral</a></li>
+                <li><a href="#trabajo">Mi trabajo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        
+        <section id="sobre-mi" class="profile-section">
+            <h2>Sobre mí</h2>
+            <div class="profile-card">
+                <img src="img/perfil.png" alt="Foto de perfil de David" class="profile-img">
+                <p>Soy un diseñador gráfico apasionado por crear experiencias visuales impactantes. Mi objetivo es ayudar a marcas y personas a comunicar su mensaje de manera efectiva a través de diseños únicos.</p>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="estudios" class="education-section">
+            <h2>Estudios Realizados</h2>
+            <h3>Educación Formal (Lista Ordenada)</h3>
+            <ol>
+                <li>Tecnólogo en Análisis y Desarrollo de Software (ADSO) - SENA</li>
+                <li>Técnico en Diseño de Medios Digitales - Instituto Técnico</li>
+            </ol>
+
+            <h3>Cursos y Certificaciones (Lista Desordenada)</h3>
+            <ul>
+                <li>Curso Avanzado de Maquetación Web (HTML5 y CSS3)</li>
+                <li>Certificación en Diseño de Interfaces de Usuario (UI/UX)</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="experiencia" class="experience-section">
+            <h2>Experiencia Laboral</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Empresa</th>
+                            <th>Cargo</th>
+                            <th>Fechas</th>
+                            <th>Responsabilidades</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Estudio Creativo Alfa</td>
+                            <td>Diseñador Junior</td>
+                            <td>Ene 2024 - Mar 2025</td>
+                            <td>Creación de piezas para redes sociales y apoyo en branding corporativo.</td>
+                        </tr>
+                        <tr>
+                            <td>Agencia Digital Prisma</td>
+                            <td>Maquetador Web UI</td>
+                            <td>Abr 2025 - Actualidad</td>
+                            <td>Diseño y estructura de interfaces limpias usando HTML, CSS y wireframes.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="trabajo" class="portfolio-section">
+            <h2>Mi trabajo</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="img/proyecto1.png" alt="Proyecto 1">
+                    <p>Proyecto 1</p>
+                </div>
+                <div class="project-card">
+                    <img src="img/proyecto2.png" alt="Proyecto 2">
+                    <p>Proyecto 2</p>
+                </div>
+                <div class="project-card">
+                    <img src="img/proyecto3.png" alt="Proyecto 3">
+                    <p>Proyecto 3</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contacto" class="main-footer">
+        <h2>Contacto</h2>
+        <form class="contact-form" action="#" method="POST">
+            <div class="form-group">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Mensaje o Propuesta:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar Mensaje</button>
+        </form>
+        <p class="footer-credits">&copy; 2026 - Evaluación Maquetación Web ADSO</p>
+    </footer>
+
+</body>
+</html>
